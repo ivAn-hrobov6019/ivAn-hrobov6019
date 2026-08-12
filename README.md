@@ -37,11 +37,6 @@ A cozy, modern web application built to help homeless animals find a new home an
 
 🔗 [Live Demo](https://diliri.github.io/js-project-dream-team-6/) · [GitHub Repo](https://github.com/Diliri/js-project-dream-team-6)
 
-## 📊 GitHub Stats
-
-![Ivan's GitHub stats](https://github-readme-stats.vercel.app/api?username=ivAn-hrobov6019&show_icons=true&theme=default)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ivAn-hrobov6019&layout=compact)
-
 ## 🌐 Connect with Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ivan-hrobov/)
